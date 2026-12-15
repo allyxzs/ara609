@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Assinaturas da bacia</title></head>
+  <body>
+    <outline text="Diário do Vale" title="Diário do Vale" type="rss" xmlUrl="https://exemplo.invalid/feeds/diario.xml" htmlUrl="https://exemplo.invalid/diario"/>
+    <outline text="Observatório do Rio" title="Observatório do Rio" type="rss" xmlUrl="https://exemplo.invalid/feeds/observatorio.atom" htmlUrl="https://exemplo.invalid/observatorio"/>
+    <outline text="Boletim da Bacia" title="Boletim da Bacia" type="rss" xmlUrl="https://exemplo.invalid/feeds/boletim.json?token=valor-de-exemplo" htmlUrl="https://exemplo.invalid/boletim"/>
+  </body>
+</opml>

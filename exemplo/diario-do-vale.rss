@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Diário do Vale</title>
+    <link>https://exemplo.invalid/diario</link>
+    <description>Notícias da cidade e do vale.</description>
+    <item>
+      <title>Nível do rio sobe 40 cm na ponte velha</title>
+      <link>https://exemplo.invalid/noticias/nivel-do-rio</link>
+      <guid isPermaLink="false">rio-nivel-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 06:40:00 -0300</pubDate>
+      <description>A régua da ponte velha marcou 40 cm a mais depois da chuva da madrugada.</description>
+    </item>
+    <item>
+      <title>Chuva forte fecha estrada do vale</title>
+      <link>https://exemplo.invalid/noticias/chuva-estrada</link>
+      <guid isPermaLink="false">diario-102</guid>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 -0300</pubDate>
+      <description>Barreira caiu no km 12 e o trânsito foi desviado pela estrada alta.</description>
+    </item>
+    <item>
+      <title>Feira de produtores abre às sete</title>
+      <link>https://exemplo.invalid/noticias/feira</link>
+      <guid isPermaLink="false">diario-103</guid>
+      <pubDate>Tue, 15 Dec 2026 05:10:00 -0300</pubDate>
+      <description>Barracas de queijo, mel e mudas ocupam a praça até o meio-dia.</description>
+    </item>
+    <item>
+      <title>Biblioteca recebe acervo de mapas antigos</title>
+      <link>https://exemplo.invalid/noticias/mapas-antigos</link>
+      <guid isPermaLink="false">diario-104</guid>
+      <pubDate>Mon, 14 Dec 2026 17:45:00 -0300</pubDate>
+      <description>Cartas hidrográficas de 1910 a 1960 entram para consulta pública.</description>
+    </item>
+  </channel>
+</rss>

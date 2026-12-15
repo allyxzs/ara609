@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Observatório do Rio</title>
+  <link href="https://exemplo.invalid/observatorio"/>
+  <updated>2026-12-15T06:40:00-03:00</updated>
+  <entry>
+    <title>Nível do rio sobe 40 cm na ponte velha</title>
+    <link rel="alternate" href="https://exemplo.invalid/noticias/nivel-do-rio?utm_source=atom"/>
+    <id>rio-nivel-20261215</id>
+    <published>2026-12-15T06:40:00-03:00</published>
+    <updated>2026-12-15T06:40:00-03:00</updated>
+    <summary>Mesma notícia republicada pelo observatório — duplicata proposital da demo.</summary>
+  </entry>
+  <entry>
+    <title>Sensor da foz volta a transmitir</title>
+    <link rel="alternate" href="https://exemplo.invalid/observatorio/sensor-foz"/>
+    <id>obs-202</id>
+    <published>2026-12-15T05:50:00-03:00</published>
+    <updated>2026-12-15T05:50:00-03:00</updated>
+    <summary>O sensor da foz voltou a medir vazão e turbidez do rio a cada dez minutos.</summary>
+  </entry>
+  <entry>
+    <title>Mapa de afluentes ganha três nascentes</title>
+    <link rel="alternate" href="https://exemplo.invalid/observatorio/nascentes"/>
+    <id>obs-203</id>
+    <published>2026-12-14T19:00:00-03:00</published>
+    <updated>2026-12-14T19:00:00-03:00</updated>
+    <summary>Três nascentes novas foram confirmadas na cabeceira e entram no mapa da bacia.</summary>
+  </entry>
+</feed>
