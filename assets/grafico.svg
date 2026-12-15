@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Mapa hidrográfico do ARA 609">
+  <rect width="820" height="460" fill="#f3ecd9"/>
+  <g stroke="#d8cdb0" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="460"/>
+    <line x1="54" y1="0" x2="54" y2="460"/>
+    <line x1="108" y1="0" x2="108" y2="460"/>
+    <line x1="162" y1="0" x2="162" y2="460"/>
+    <line x1="216" y1="0" x2="216" y2="460"/>
+    <line x1="270" y1="0" x2="270" y2="460"/>
+    <line x1="324" y1="0" x2="324" y2="460"/>
+    <line x1="378" y1="0" x2="378" y2="460"/>
+    <line x1="432" y1="0" x2="432" y2="460"/>
+    <line x1="486" y1="0" x2="486" y2="460"/>
+    <line x1="540" y1="0" x2="540" y2="460"/>
+    <line x1="594" y1="0" x2="594" y2="460"/>
+    <line x1="648" y1="0" x2="648" y2="460"/>
+    <line x1="702" y1="0" x2="702" y2="460"/>
+    <line x1="756" y1="0" x2="756" y2="460"/>
+    <line x1="810" y1="0" x2="810" y2="460"/>
+    <line x1="0" y1="0" x2="820" y2="0"/>
+    <line x1="0" y1="54" x2="820" y2="54"/>
+    <line x1="0" y1="108" x2="820" y2="108"/>
+    <line x1="0" y1="162" x2="820" y2="162"/>
+    <line x1="0" y1="216" x2="820" y2="216"/>
+    <line x1="0" y1="270" x2="820" y2="270"/>
+    <line x1="0" y1="324" x2="820" y2="324"/>
+    <line x1="0" y1="378" x2="820" y2="378"/>
+    <line x1="0" y1="432" x2="820" y2="432"/>
+  </g>
+  <text x="40" y="46" font-family="Georgia, serif" font-size="25" fill="#173a4d">Bacia do ARA 609 — afluentes virando um rio</text>
+  <text x="40" y="68" font-family="ui-monospace, monospace" font-size="13" fill="#5a7182">10 itens brutos · 1 duplicata removida · rio único com 9 itens</text>
+  <path d="M 60 122 C 200 96, 300 152, 420 186 S 520 242, 560 250" fill="none" stroke="#1d6f8e" stroke-width="12.6" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="60" cy="122" r="6" fill="#1d6f8e"/>
+  <text x="60" y="106" font-family="Georgia, serif" font-size="16" fill="#173a4d">Diário do Vale</text>
+  <text x="60" y="146" font-family="ui-monospace, monospace" font-size="12" fill="#5a7182">4 itens no rio único</text>
+  <path d="M 60 194 C 200 168, 300 224, 420 222 S 520 242, 560 250" fill="none" stroke="#2a9d8f" stroke-width="10.2" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="60" cy="194" r="6" fill="#2a9d8f"/>
+  <text x="60" y="178" font-family="Georgia, serif" font-size="16" fill="#173a4d">Boletim da Bacia</text>
+  <text x="60" y="218" font-family="ui-monospace, monospace" font-size="12" fill="#5a7182">3 itens no rio único</text>
+  <path d="M 60 266 C 200 240, 300 296, 420 258 S 520 242, 560 250" fill="none" stroke="#457b9d" stroke-width="7.8" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="60" cy="266" r="6" fill="#457b9d"/>
+  <text x="60" y="250" font-family="Georgia, serif" font-size="16" fill="#173a4d">Observatório do Rio</text>
+  <text x="60" y="290" font-family="ui-monospace, monospace" font-size="12" fill="#5a7182">2 itens no rio único</text>
+  <path d="M 560 250 C 610 300, 660 340, 740 428" fill="none" stroke="#14455e" stroke-width="15" stroke-linecap="round"/>
+  <path d="M 560 250 C 610 300, 660 340, 740 428" fill="none" stroke="#7fc4d8" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 14"/>
+  <circle cx="578.0" cy="276.0" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Nível do rio sobe 40 cm na ponte velha</title></circle>
+  <circle cx="596.8" cy="294.8" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Chuva forte fecha estrada do vale</title></circle>
+  <circle cx="615.5" cy="313.5" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Previsão: pancadas até o meio-dia</title></circle>
+  <circle cx="634.3" cy="332.3" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Sensor da foz volta a transmitir</title></circle>
+  <circle cx="653.0" cy="351.0" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Feira de produtores abre às sete</title></circle>
+  <circle cx="671.8" cy="369.8" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Mutirão limpa margens no sábado</title></circle>
+  <circle cx="690.5" cy="388.5" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Mapa de afluentes ganha três nascentes</title></circle>
+  <circle cx="709.3" cy="407.3" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Biblioteca recebe acervo de mapas antigos</title></circle>
+  <circle cx="728.0" cy="426.0" r="4.5" fill="#e9c46a" stroke="#173a4d" stroke-width="1.4"><title>Calendário de cheias atualizado</title></circle>
+  <text x="600" y="238" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#14455e">rio único</text>
+  <g font-family="ui-monospace, monospace" font-size="11" fill="#5a7182">
+    <text x="40" y="436">escala: espessura do traço = vazão do afluente · boias amarelas = itens do rio</text>
+  </g>
+</svg>

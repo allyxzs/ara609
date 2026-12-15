@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 609 Coletor de Feeds">
+  <rect width="192" height="192" rx="26" fill="#f3ecd9"/>
+  <g stroke="#d8cdb0" stroke-width="2">
+    <line x1="48" y1="0" x2="48" y2="192"/><line x1="96" y1="0" x2="96" y2="192"/><line x1="144" y1="0" x2="144" y2="192"/>
+    <line x1="0" y1="48" x2="192" y2="48"/><line x1="0" y1="96" x2="192" y2="96"/><line x1="0" y1="144" x2="192" y2="144"/>
+  </g>
+  <path d="M18 34 C 60 26, 78 52, 108 78" fill="none" stroke="#1d6f8e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M14 82 C 52 76, 76 88, 108 96" fill="none" stroke="#2a9d8f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M22 132 C 58 128, 84 112, 108 102" fill="none" stroke="#457b9d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M108 78 C 116 104, 128 132, 158 172" fill="none" stroke="#14455e" stroke-width="17" stroke-linecap="round"/>
+  <path d="M108 78 C 116 104, 128 132, 158 172" fill="none" stroke="#7fc4d8" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 12"/>
+  <circle cx="18" cy="34" r="7" fill="#1d6f8e"/>
+  <circle cx="14" cy="82" r="6" fill="#2a9d8f"/>
+  <circle cx="22" cy="132" r="6" fill="#457b9d"/>
+  <circle cx="126" cy="124" r="7" fill="#e9c46a" stroke="#173a4d" stroke-width="2.5"/>
+  <circle cx="144" cy="152" r="7" fill="#e9c46a" stroke="#173a4d" stroke-width="2.5"/>
+</svg>
